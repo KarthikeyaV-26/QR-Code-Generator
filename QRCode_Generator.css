@@ -1,0 +1,114 @@
+body {
+    font-family: 'Segoe UI', sans-serif, Arial;
+    background: linear-gradient(to right, #F4F4F4, #E8EDF0);
+    margin: 0;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #F8FAFB;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(10px);
+    max-width: 600px;
+    width: 100%;
+    transition: all 0.5s ease-in-out;
+}
+
+h1 {
+    margin-bottom: 1.5rem;
+    color: #C49A35;
+    font-size: 2rem;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="color"] {
+    padding: 0.6rem;
+    margin: 0.5rem 0;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border 0.5s ease, box-shadow 0.5s ease;
+}
+
+input:focus {
+    border-color: #C49A35;
+    box-shadow: 0 0 6px rgba(196, 154, 53, 0.35);
+    outline: none;
+}
+
+.options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.options label {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.9rem;
+    color: #454B45;
+}
+
+button {
+    padding: 0.8rem 2rem;
+    margin-top: 1.5rem;
+    background: #B58A2A;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: crosshair;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.5s ease, transform 0.5 ease;
+}
+
+button::after {
+    content: "→";
+    position: absolute;
+    right: 20px;
+    opacity: 0;
+    transition: all 0.5s ease;
+}
+
+button:hover {
+    background: #967020;
+    padding-right: 2.5rem;
+    transform: translateY(-2px);
+}
+
+button:hover::after {
+    opacity: 1;
+    right: 10px;
+}
+
+.preview-box {
+    margin-top: 2rem;
+    background-color: #F9F7F0;
+    padding: 1.5rem;
+    border-radius: 16px;
+    box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.04);
+    backdrop-filter: blur(7px);
+    transition: all 0.5s ease;
+}
+
+.preview-box h2 {
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+    color: #454137;
+}
+
+#qrcode {
+    display: flex;
+    justify-content: center;
+    transition: all 0.5s ease-in-out;
+}
