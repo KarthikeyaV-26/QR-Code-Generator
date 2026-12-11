@@ -9,3 +9,12 @@ A simple and customizable online tool that lets users generate QR codes from tex
 - You can download a PNG of the QR code by clicking a button at the bottom
 - Has a QR code preview of the link you pasted
 - The size bar has arrows 
+
+## Built With
+- html
+- css
+- java script
+
+## Try It For Yourself!
+https://karthikeyav-26.github.io/QR-Code-Generator/ 
+
