@@ -17,11 +17,11 @@ A simple tool that lets people make QR codes from text or URLs, change colours, 
 - css
 - java script
 
-## Try It For Yourself!
-https://karthikeyav-26.github.io/QR-Code-Generator/ 
-
 ## Demo
 https://youtu.be/g58HMjr1C0Q 
+
+## Try It For Yourself!
+https://karthikeyav-26.github.io/QR-Code-Generator/ 
 
 ## Github Clone
 1. Clone the repo: bash git clone https://github.com 
