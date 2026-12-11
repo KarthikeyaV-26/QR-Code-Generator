@@ -28,5 +28,11 @@ https://karthikeyav-26.github.io/QR-Code-Generator/
 2. Open the html file to run it
 3. To run online push the file to github and enable github pages
 
-## What I Learned
+## **Problems**
+- The download button didn't work for some time, and I didn't really understand on how to do it
+- When making the git.io part it kept showing my readme instead of the html file so I was really confused what was happening (dont judge it was my first time)
+- I didnt know which colors to use for the website.
+- I also didn't have git and I wrote all of it in vs code before using git
+
+## **What I Learned**
 - 
