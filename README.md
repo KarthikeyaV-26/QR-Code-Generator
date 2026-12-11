@@ -1,5 +1,7 @@
 # QR-Code-Generator
-A simple and customizable online tool that lets users generate QR codes from text or URLs, change colours and sizes, preview results, and download QR codes as PNG images.
+
+## Introduction
+A simple tool that lets people make QR codes from text or URLs, change colours, sizes, and see a preview before the download it as a PNG. It is for people who don't want to pay for a QR code website or watch 10 ads to create their QR code!
 
 ## Main Features
 - It makes custom QR Codes (duh)
