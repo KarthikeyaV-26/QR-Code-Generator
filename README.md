@@ -21,7 +21,10 @@ A simple tool that lets people make QR codes from text or URLs, change colours, 
 ## **Built With**
 - html
 - css
-- java script
+- javascript
+
+## **Preview**
+![QR Code Generator](screenshot.png) 
 
 ## **Demo**
 https://youtu.be/g58HMjr1C0Q 
