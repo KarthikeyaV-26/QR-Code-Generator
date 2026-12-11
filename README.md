@@ -18,3 +18,8 @@ A simple and customizable online tool that lets users generate QR codes from tex
 ## Try It For Yourself!
 https://karthikeyav-26.github.io/QR-Code-Generator/ 
 
+## Demo
+https://youtu.be/g58HMjr1C0Q 
+
+## What I Learned
+- 
