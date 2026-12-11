@@ -1,9 +1,9 @@
-# QR-Code-Generator
+# <ins>***QR-Code-Generator***</ins>
 
-## Introduction
+## **Introduction**
 A simple tool that lets people make QR codes from text or URLs, change colours, sizes, and see a preview before the download it as a PNG. It is for people who don't want to pay for a QR code website or watch 10 ads to create their QR code! It can be used by anyone who just wants a quick way for people to visit their website or any for any reason they want a QR code. 
 
-## Main Features
+## **Main Features**
 - It makes custom QR Codes (duh)
 - It can create and type of QR code with a text or a URL
 - You can change the size of the QR code
@@ -12,18 +12,18 @@ A simple tool that lets people make QR codes from text or URLs, change colours, 
 - Has a QR code preview of the link you pasted
 - The size bar has arrows 
 
-## Built With
+## **Built With**
 - html
 - css
 - java script
 
-## Demo
+## **Demo**
 https://youtu.be/g58HMjr1C0Q 
 
-## Try It For Yourself!
+## **Try It For Yourself!**
 https://karthikeyav-26.github.io/QR-Code-Generator/ 
 
-## Github Clone
+## **Github Clone**
 1. Clone the repo: bash git clone https://github.com 
 2. Open the html file to run it
 3. To run online push the file to github and enable github pages
